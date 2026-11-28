@@ -1,0 +1,15 @@
+# generated tables, notebook outputs and script results (the code makes them)
+data/generated/
+outputs/
+results/
+# raw simulation and Zeo++ output (not distributed)
+raw/
+# Python and editor files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article below."
+doi: "10.1016/j.ijhydene.2026.158939"
+title: "MOF screening for CO2/H2 separation with GCMC and machine learning"
+authors:
+  - family-names: Ilyas
+    given-names: Danish
+    orcid: "https://orcid.org/0009-0009-6997-2370"
+  - family-names: Sajid
+    given-names: Hasnain
+  - family-names: Miller
+    given-names: Ronald E.
+  - family-names: Ayub
+    given-names: Khurshid
+license: MIT
+repository-code: "https://github.com/Dani-Sh113/MOF_Screening_ML_Repo"
+preferred-citation:
+  type: article
+  title: "High-throughput screening of a novel experimental MOF database assisted by machine learning for CO2/H2 separation"
+  authors:
+    - family-names: Ilyas
+      given-names: Danish
+    - family-names: Sajid
+      given-names: Hasnain
+    - family-names: Miller
+      given-names: Ronald E.
+    - family-names: Ayub
+      given-names: Khurshid
+  journal: "International Journal of Hydrogen Energy"
+  year: 2027
+  volume: 297
+  start: 158939
+  doi: "10.1016/j.ijhydene.2026.158939"

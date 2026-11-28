@@ -1,0 +1,13 @@
+# Versions the saved models were built with (Google Colab, 2025).
+# scikit-learn must match the pickles; TPOT is needed to unpickle its building blocks.
+scikit-learn==1.6.1
+tpot==1.1.0
+xgboost
+numpy
+pandas
+joblib
+setuptools<81   # TPOT 1.1.0 imports pkg_resources
+# for the notebooks
+shap
+matplotlib
+seaborn
